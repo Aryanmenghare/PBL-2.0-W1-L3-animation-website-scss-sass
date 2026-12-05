@@ -1,0 +1,22 @@
+@use 'sass:color';
+@use '../abstracts' as *;
+
+.card {
+  @include flex(space-between, stretch, space(4));
+  flex-direction: column;
+  min-height: 15rem;
+  padding: space(4);
+  border-radius: $radius-lg;
+  background: $foam;
+  transition: transform .3s $ease, background-color .3s $ease;
+  h3 { font-size: 1.5rem; }
+  p { max-width: 34ch; }
+  &:hover { transform: translateY(-4px); background: color.scale($foam, $lightness: -4%); }
+  &--wide {
+    background: $kelp;
+    color: $paper;
+    &:hover { background: color.scale($kelp, $lightness: -10%); }
+    @include up(md) { grid-column: span 2; }
+  }
+  @include reduced-motion { transition: none; }
+}
