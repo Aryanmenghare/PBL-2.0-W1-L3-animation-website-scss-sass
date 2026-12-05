@@ -1,0 +1,19 @@
+@use '../abstracts' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  padding: .875rem 1.75rem;
+  border: 2px solid $buoy;
+  border-radius: 999px;
+  background: $buoy;
+  color: $abyss;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .25s $ease, background-color .25s $ease;
+  &:hover { transform: translateY(-2px); }
+  &:active { transform: none; }
+  &--ghost { background: transparent; color: inherit; border-color: currentColor; &:hover { background: rgba($foam, .12); } }
+  &--small { padding: .5rem 1.1rem; font-size: .9rem; }
+  @include reduced-motion { transition: none; }
+}

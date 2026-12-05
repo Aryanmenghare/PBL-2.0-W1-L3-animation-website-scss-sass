@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fathom: a dive log that fills itself in</title>
+<meta name="description" content="Fathom imports every dive from your dive computer and keeps your log, gas and buddy sign-offs in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="logo" href="#top">Fathom</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a class="btn btn--small" href="#get">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <h1 class="reveal">Every dive logged before you towel off.</h1>
+        <p class="hero__lead reveal">Fathom reads your dive computer over Bluetooth, fills in the log, and keeps your gas and decompression numbers in one place.</p>
+        <div class="hero__actions reveal">
+          <a class="btn" href="#get">Download for iOS</a>
+          <a class="btn btn--ghost" href="#how">See how it works</a>
+        </div>
+      </div>
+      <div class="gauge reveal" aria-hidden="true">
+        <div class="gauge__scale"><span class="gauge__marker"></span></div>
+        <dl class="gauge__readout">
+          <div><dt>Depth</dt><dd>32 m</dd></div>
+          <div><dt>Bottom time</dt><dd>41 min</dd></div>
+          <div><dt>Tank</dt><dd>110 bar</dd></div>
+        </dl>
+        <div class="bubbles"><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section features" id="features">
+    <div class="container">
+      <h2 class="section__title">What Fathom takes off your plate</h2>
+      <div class="features__grid">
+        <article class="card card--wide">
+          <h3>Automatic import</h3>
+          <p>Pair your dive computer once. Each dive arrives in your log the moment you surface, with the full depth profile.</p>
+        </article>
+        <article class="card"><h3>Gas tracking</h3><p>Record tank size, mix and pressure for every dive.</p></article>
+        <article class="card"><h3>Offline dive sites</h3><p>Save sites to your phone and open them on the boat with no signal.</p></article>
+        <article class="card"><h3>Buddy sign-off</h3><p>Your buddy confirms the log from their own phone.</p></article>
+        <article class="card"><h3>Export</h3><p>Download a PDF or CSV for your dive shop or certification agency.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section steps" id="how">
+    <div class="container">
+      <h2 class="section__title">From the shore to the log in three steps</h2>
+      <ol class="steps__list">
+        <li class="steps__item"><h3>Pair</h3><p>Connect your dive computer over Bluetooth. It takes about a minute.</p></li>
+        <li class="steps__item"><h3>Dive</h3><p>Dive as usual. Fathom stays out of the way until you surface.</p></li>
+        <li class="steps__item"><h3>Review</h3><p>On the boat ride back, check the log, edit it and ask your buddy to sign.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section cta" id="get">
+    <div class="container cta__inner">
+      <h2>Your next dive starts with a clean log.</h2>
+      <a class="btn" href="#top">Download for iOS</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__bar">
+    <p>&copy; 2026 Fathom</p>
+    <ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li><li><a href="#">Contact</a></li></ul>
+  </div>
+</footer>
+</body>
+</html>
