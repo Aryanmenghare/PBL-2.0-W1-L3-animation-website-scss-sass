@@ -1,0 +1,18 @@
+// Design tokens. Replace these with the values from your Figma file.
+$abyss: #072b36;
+$kelp:  #1f6f5c;
+$foam:  #e6f4f1;
+$paper: #f7fbfa;
+$buoy:  #ffc53d;
+$ink:   #0d1f26;
+
+$font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+$font-body:    'Public Sans', system-ui, sans-serif;
+
+// 8px-based spacing scale (rem)
+$space: (1: .5rem, 2: 1rem, 3: 1.5rem, 4: 2rem, 6: 3rem, 8: 4rem, 12: 6rem);
+$breakpoints: (sm: 40em, md: 56em, lg: 75em);
+
+$container: 72rem;
+$radius-lg: 20px;
+$ease: cubic-bezier(.2, .7, .2, 1);

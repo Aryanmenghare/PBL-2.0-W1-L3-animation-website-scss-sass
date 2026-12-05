@@ -1,0 +1,28 @@
+@use 'sass:map';
+@use 'variables' as *;
+
+@function space($key) { @return map.get($space, $key); }
+
+@mixin up($bp) {
+  @media (min-width: map.get($breakpoints, $bp)) { @content; }
+}
+
+@mixin flex($justify: flex-start, $align: center, $gap: 0) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin container {
+  width: min(100% - 2rem, $container);
+  margin-inline: auto;
+}
+
+@mixin fluid-type($min, $max) {
+  font-size: clamp(#{$min}, calc(1rem + 4vw), #{$max});
+}
+
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) { @content; }
+}
