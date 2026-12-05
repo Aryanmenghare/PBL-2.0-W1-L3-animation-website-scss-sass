@@ -1,0 +1,9 @@
+@use '../abstracts' as *;
+
+// Grid: 1 column, then 2, then 3 (the wide card spans two on desktop).
+.features__grid {
+  display: grid;
+  gap: space(2);
+  @include up(sm) { grid-template-columns: repeat(2, 1fr); }
+  @include up(md) { grid-template-columns: repeat(3, 1fr); }
+}
